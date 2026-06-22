@@ -46,20 +46,9 @@ python -m vocalpitch.cli input.wav --no-json --no-txt
 | 同音合并间隙 | 20 ms | 同音高碎片合并窗口 |
 | 中值滤波窗口 | 0（关闭） | 平滑音高毛刺，推荐 5，仅对高置信度帧生效 |
 
-## 歌词写入 MIDI
+## 歌词
 
-在 Web UI 的歌词框输入歌词，空格分行：
-
-```
-yi shan yi shan liang jing jing
-man tian dou shi xiao xing xing
-```
-
-- 每行 = 一个乐句
-- 空格拆分 = 一字一音
-- 留空 = 不写歌词
-
-> **注意**：标准 MIDI 1.0 不支持中文，歌词请用拼音。导入 SynthV 后用 `Ctrl+L` 替换为中文。
+> MIDI 歌词在 Synthesizer V 中存在兼容性问题，暂不支持。歌词代码保留在 `midi_writer.py` 中，后续修复。
 
 ## 支持的格式
 

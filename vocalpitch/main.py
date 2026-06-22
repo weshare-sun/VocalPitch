@@ -275,9 +275,10 @@ def create_ui():
                     step=2,
                 )
                 lyrics_input = gr.Textbox(
-                    label="🎤 歌词 (用空格/换行分隔，如: 一 闪 一 闪 亮 晶 晶，留空则不写入)",
-                    placeholder="每词对应一个音符，按空格分隔...",
+                    label="歌词 (暂不支持，MIDI歌词在SV中兼容性有问题)",
+                    placeholder="暂不可用",
                     lines=2,
+                    interactive=False,
                 )
 
                 analyze_btn = gr.Button("🚀 开始分析", variant="primary", size="lg")
